@@ -50,6 +50,14 @@ export const tools: Tool[] = [
       "Publishes one local video and its exact caption from a bound Threads profile.",
   },
   {
+    name: "linkedin-automation",
+    platform: "LinkedIn",
+    cli: "linkedin-automation",
+    repo: gh("linkedin-automation"),
+    summary:
+      "Reads your LinkedIn conversations and sends a message once per request, from the command line or a local HTTP service.",
+  },
+  {
     name: "x-automation",
     platform: "X",
     cli: "x-publish",
