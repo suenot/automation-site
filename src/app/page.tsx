@@ -12,9 +12,10 @@ export default function Home() {
         </h1>
         <p className="mt-4 max-w-2xl text-lg text-neutral-600 dark:text-neutral-400">
           Open-source tools that publish your finished videos and, on LinkedIn,
-          X, Instagram and Pinterest, read and answer your direct messages. Each
-          tool works in your own signed-in account through a real browser, takes
-          its schedule from you, and never sends the same request twice.
+          X, Instagram, Pinterest and TikTok, read and answer your direct
+          messages. Each tool works in your own signed-in account through a real
+          browser, takes its schedule from you, and never sends the same request
+          twice.
         </p>
         <div className="mt-6 flex gap-3">
           <a

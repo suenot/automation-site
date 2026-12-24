@@ -4,6 +4,11 @@ Format: [Keep a Changelog](https://keepachangelog.com). Versions follow SemVer.
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-24
+
+### Changed
+- TikTok joins LinkedIn, X, Instagram and Pinterest as a network whose direct messages the tools read and answer. Its entry names both commands: `tiktok-automation` for messages, `tiktok-publish` for videos.
+
 ## [0.4.0] - 2026-12-24
 
 ### Changed

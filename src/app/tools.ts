@@ -28,10 +28,10 @@ export const tools: Tool[] = [
   {
     name: "tiktok-automation",
     platform: "TikTok",
-    cli: "tiktok-publish",
+    cli: "tiktok-automation, tiktok-publish",
     repo: gh("tiktok-automation"),
     summary:
-      "Publishes one finished local video through TikTok Studio, with UI acceptance checks and post reconciliation.",
+      "Reads and sends your direct messages, from the command line or a local HTTP service. Also publishes finished videos through TikTok Studio.",
   },
   {
     name: "pinterest-automation",
