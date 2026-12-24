@@ -1,0 +1,20 @@
+# Changelog
+
+Format: [Keep a Changelog](https://keepachangelog.com). Versions follow SemVer.
+
+## [Unreleased]
+
+## [0.2.0] - 2026-12-24
+
+### Added
+- inbox-automation, the shared core of the message tools, is on the list.
+
+### Changed
+- The page says what the tools do now: they publish videos and, on LinkedIn and X, read and answer direct messages.
+- The X entry names both of its commands: `x-automation` for messages, `x-publish` for posts.
+- The README describes this site.
+
+## [0.1.0] - 2026-12-22
+
+### Added
+- The page with the publishing tools and the link to the workspace (2026-10-31), then linkedin-automation (2026-12-22).

@@ -60,10 +60,10 @@ export const tools: Tool[] = [
   {
     name: "x-automation",
     platform: "X",
-    cli: "x-publish",
+    cli: "x-automation, x-publish",
     repo: gh("x-automation"),
     summary:
-      "Reusable X video publisher with the same account, metadata and journal contract as the other tools.",
+      "Reads and sends your direct messages, from the command line or a local HTTP service. Also reads the feed and search, replies and publishes videos.",
   },
   {
     name: "youtube-automation",
@@ -72,6 +72,14 @@ export const tools: Tool[] = [
     repo: gh("youtube-automation"),
     summary:
       "Prepares titles, descriptions, tags, chapters and subtitles, then uploads through YouTube Studio. Two pinned submodules.",
+  },
+  {
+    name: "inbox-automation",
+    platform: "Message services",
+    cli: "library",
+    repo: gh("inbox-automation"),
+    summary:
+      "The shared core of the message tools: sign-in window, one-time sends and one local HTTP API. Add a network by writing the part that drives its page.",
   },
   {
     name: "metadata-automation",

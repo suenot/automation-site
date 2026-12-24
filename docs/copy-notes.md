@@ -1,0 +1,24 @@
+# Copy notes
+
+## 2026-12-24: messages join publishing
+
+Meanings for a developer who arrives from GitHub or a search:
+1. These tools act in my own accounts, without an official API. (kept)
+2. They do two jobs: publish videos, and read and answer direct messages. (kept)
+3. A retry cannot post or send twice. (kept)
+4. The schedule stays with my own code. (kept, short)
+5. The browser resists fingerprinting. (dropped from the lead: a means, described in each README)
+
+Headline variants:
+1. Your social accounts, from the command line (chosen: names what it is and covers both jobs)
+2. Social publishing automation (the old one: leaves messages out)
+3. Social network automation
+4. Command-line tools for social networks
+5. Post and answer from your terminal
+6. Publish and reply without an official API
+7. One tool per social network
+8. Script your own social accounts
+9. Social networks your scripts can use
+10. Publish videos, answer messages, from code
+
+The page title keeps the words people search for: "Social network automation from the command line".
