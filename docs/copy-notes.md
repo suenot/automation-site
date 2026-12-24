@@ -26,3 +26,7 @@ The page title keeps the words people search for: "Social network automation fro
 ## 2026-12-24: Instagram messages
 
 Instagram now does both jobs, so it is named with LinkedIn and X in the lead and its entry starts with messages, like the X entry. Tried for the lead: "on three networks" (hides the names people look for), "where the network allows it" (untrue: none of them does).
+
+## 2026-12-24: Pinterest messages
+
+Same change as for Instagram: Pinterest is named in the lead, and its entry starts with messages. The entry lost "explicitly bound account", "AI disclosure flags" and "exact metadata": they are details of the README, and "a board you own" keeps the one limit a reader meets first.

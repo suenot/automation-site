@@ -36,10 +36,10 @@ export const tools: Tool[] = [
   {
     name: "pinterest-automation",
     platform: "Pinterest",
-    cli: "pinterest-publish",
+    cli: "pinterest-automation, pinterest-publish",
     repo: gh("pinterest-automation"),
     summary:
-      "Publishes one video Pin to an explicitly bound account and owned board, with AI disclosure flags and exact metadata.",
+      "Reads and sends your direct messages, from the command line or a local HTTP service. Also publishes video Pins to a board you own.",
   },
   {
     name: "threads-automation",
