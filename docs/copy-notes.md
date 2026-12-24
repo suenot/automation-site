@@ -30,3 +30,7 @@ Instagram now does both jobs, so it is named with LinkedIn and X in the lead and
 ## 2026-12-24: Pinterest messages
 
 Same change as for Instagram: Pinterest is named in the lead, and its entry starts with messages. The entry lost "explicitly bound account", "AI disclosure flags" and "exact metadata": they are details of the README, and "a board you own" keeps the one limit a reader meets first.
+
+## 2026-12-24: TikTok messages
+
+Same change as for Pinterest. The entry lost "UI acceptance checks and post reconciliation": they are details of the README. Five names in the lead is the most one sentence carries; the next network should turn the list into "on five networks and more" or move it out of the lead.
