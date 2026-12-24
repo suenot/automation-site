@@ -22,3 +22,7 @@ Headline variants:
 10. Publish videos, answer messages, from code
 
 The page title keeps the words people search for: "Social network automation from the command line".
+
+## 2026-12-24: Instagram messages
+
+Instagram now does both jobs, so it is named with LinkedIn and X in the lead and its entry starts with messages, like the X entry. Tried for the lead: "on three networks" (hides the names people look for), "where the network allows it" (untrue: none of them does).
