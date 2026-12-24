@@ -4,6 +4,12 @@ Format: [Keep a Changelog](https://keepachangelog.com). Versions follow SemVer.
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-24
+
+### Changed
+- YouTube is now a network whose comments the tools read and answer. Its entry names the new command `youtube-automation` next to the metadata and upload submodules.
+- The page description names YouTube comments.
+
 ## [0.6.0] - 2026-12-24
 
 ### Changed

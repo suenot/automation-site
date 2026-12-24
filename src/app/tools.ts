@@ -68,10 +68,10 @@ export const tools: Tool[] = [
   {
     name: "youtube-automation",
     platform: "YouTube",
-    cli: "metadata + prepare",
+    cli: "youtube-automation, metadata + prepare",
     repo: gh("youtube-automation"),
     summary:
-      "Prepares titles, descriptions, tags, chapters and subtitles, then uploads through YouTube Studio. Two pinned submodules.",
+      "Reads the comments on your channel and publishes your replies, from the command line or a local HTTP service. Two submodules prepare titles, descriptions and subtitles, then upload through YouTube Studio.",
   },
   {
     name: "inbox-automation",
