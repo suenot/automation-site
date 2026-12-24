@@ -40,3 +40,9 @@ Same change as for Pinterest. The entry lost "UI acceptance checks and post reco
 Threads is the sixth network with messages, so the names left the lead: it says "on most of the networks below", and the list right under it names each network and what its tool does. The names people search for stay in the page description.
 Tried for the lead: "on six networks" (goes stale with the next one), "on five networks and more" (vague where the page can be exact), no limit at all (untrue: Facebook and YouTube have no messages).
 The Threads entry lost "exact caption" and "bound profile": they are details of the README.
+
+## 2026-12-24: YouTube comments
+
+YouTube has no direct messages, so the entry says "comments on your channel" and "publishes your replies": a reader must see that an answer there is public.
+Tried: "Reads and answers your YouTube comments" (sounds like the comments you wrote), "Reads and sends comments" (does not say that they are replies on your own channel).
+The lead stays: "on most of the networks below, read and answer your direct messages" is still true, and the comments stand in the entry. The entry lost "tags, chapters" and "pinned": they are details of the README.
