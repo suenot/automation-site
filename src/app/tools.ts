@@ -12,10 +12,10 @@ export const tools: Tool[] = [
   {
     name: "facebook-automation",
     platform: "Facebook",
-    cli: "facebook-publish",
+    cli: "facebook-automation, facebook-publish",
     repo: gh("facebook-automation"),
     summary:
-      "Publishes one finished local video as a personal-profile Reel through persistent Camoufox, with an idempotent request journal.",
+      "Reads and sends your Messenger messages, from the command line or a local HTTP service. Also publishes a video as a Reel on your profile.",
   },
   {
     name: "instagram-automation",
