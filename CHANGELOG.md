@@ -4,6 +4,11 @@ Format: [Keep a Changelog](https://keepachangelog.com). Versions follow SemVer.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-24
+
+### Changed
+- Pinterest joins LinkedIn, X and Instagram as a network whose direct messages the tools read and answer. Its entry names both commands: `pinterest-automation` for messages, `pinterest-publish` for Pins.
+
 ## [0.3.0] - 2026-12-24
 
 ### Changed
