@@ -46,3 +46,11 @@ The Threads entry lost "exact caption" and "bound profile": they are details of 
 YouTube has no direct messages, so the entry says "comments on your channel" and "publishes your replies": a reader must see that an answer there is public.
 Tried: "Reads and answers your YouTube comments" (sounds like the comments you wrote), "Reads and sends comments" (does not say that they are replies on your own channel).
 The lead stays: "on most of the networks below, read and answer your direct messages" is still true, and the comments stand in the entry. The entry lost "tags, chapters" and "pinned": they are details of the README.
+
+## 2026-12-24: Facebook messages
+
+Meanings: Facebook is a network whose messages the tool reads and answers, and publishing a Reel stays. Dropped: the PIN of encrypted chats and the read mark, both are in the README, before the sign-in.
+Chosen: "Reads and sends your Messenger messages, from the command line or a local HTTP service. Also publishes a video as a Reel on your profile."
+Tried: "Reads and sends your direct messages" (the same words as the other entries, but on Facebook people call it Messenger), "Reads and answers your Facebook chats" ("chats" is unclear next to comments), "Messenger from the command line" (hides the HTTP service).
+The entry lost "persistent Camoufox" and "idempotent request journal": they are details of the README.
+The lead stays: "on most of the networks below" is exact, all but YouTube have messages.

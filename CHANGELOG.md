@@ -4,6 +4,12 @@ Format: [Keep a Changelog](https://keepachangelog.com). Versions follow SemVer.
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-24
+
+### Changed
+- Facebook is now a network whose messages the tools read and answer. Its entry names the new command `facebook-automation` next to `facebook-publish`.
+- The page description names Facebook among the networks with messages.
+
 ## [0.7.0] - 2026-12-24
 
 ### Changed

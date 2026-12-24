@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Social network automation from the command line",
-  description: "Open-source command-line tools that publish video to Facebook, Instagram, TikTok, Pinterest, Threads, X and YouTube, and read and send direct messages on LinkedIn, X, Instagram, Pinterest, TikTok and Threads. Comments on YouTube too.",
+  description: "Open-source command-line tools that publish video to Facebook, Instagram, TikTok, Pinterest, Threads, X and YouTube, and read and send direct messages on LinkedIn, X, Instagram, Pinterest, TikTok, Threads and Facebook. Comments on YouTube too.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
