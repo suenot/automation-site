@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Social publishing automation",
-  description: "Open-source CLIs that publish video to Facebook, Instagram, TikTok, Pinterest, Threads, X and YouTube.",
+  title: "Social network automation from the command line",
+  description: "Open-source command-line tools that publish video to Facebook, Instagram, TikTok, Pinterest, Threads, X and YouTube, and read and send direct messages on LinkedIn and X.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
