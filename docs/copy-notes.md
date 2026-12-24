@@ -34,3 +34,9 @@ Same change as for Instagram: Pinterest is named in the lead, and its entry star
 ## 2026-12-24: TikTok messages
 
 Same change as for Pinterest. The entry lost "UI acceptance checks and post reconciliation": they are details of the README. Five names in the lead is the most one sentence carries; the next network should turn the list into "on five networks and more" or move it out of the lead.
+
+## 2026-12-24: Threads messages
+
+Threads is the sixth network with messages, so the names left the lead: it says "on most of the networks below", and the list right under it names each network and what its tool does. The names people search for stay in the page description.
+Tried for the lead: "on six networks" (goes stale with the next one), "on five networks and more" (vague where the page can be exact), no limit at all (untrue: Facebook and YouTube have no messages).
+The Threads entry lost "exact caption" and "bound profile": they are details of the README.
