@@ -4,6 +4,14 @@ Format: [Keep a Changelog](https://keepachangelog.com). Versions follow SemVer.
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-24
+
+### Changed
+- Instagram joins LinkedIn and X as a network whose direct messages the tools read and answer. Its entry names both commands: `instagram-automation` for messages, `igpub` for posts.
+
+### Security
+- Next.js 16.5.3 instead of 16.4.3, which has published security advisories.
+
 ## [0.2.0] - 2026-12-24
 
 ### Added

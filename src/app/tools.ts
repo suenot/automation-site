@@ -20,10 +20,10 @@ export const tools: Tool[] = [
   {
     name: "instagram-automation",
     platform: "Instagram",
-    cli: "igpub",
+    cli: "instagram-automation, igpub",
     repo: gh("instagram-automation"),
     summary:
-      "Reels, photos and ordered image carousels through a private persistent Camoufox profile. The (account, request_id) journal prevents duplicates.",
+      "Reads and sends your direct messages, from the command line or a local HTTP service. Also publishes Reels, photos and image carousels.",
   },
   {
     name: "tiktok-automation",
