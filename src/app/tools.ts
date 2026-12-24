@@ -44,10 +44,10 @@ export const tools: Tool[] = [
   {
     name: "threads-automation",
     platform: "Threads",
-    cli: "threads-publish",
+    cli: "threads-automation, threads-publish",
     repo: gh("threads-automation"),
     summary:
-      "Publishes one local video and its exact caption from a bound Threads profile.",
+      "Reads and sends your direct messages, from the command line or a local HTTP service. Also publishes a video with its caption.",
   },
   {
     name: "linkedin-automation",

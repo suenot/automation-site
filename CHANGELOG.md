@@ -4,6 +4,12 @@ Format: [Keep a Changelog](https://keepachangelog.com). Versions follow SemVer.
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-24
+
+### Changed
+- Threads is now a network whose direct messages the tools read and answer. Its entry names both commands: `threads-automation` for messages, `threads-publish` for videos.
+- The lead no longer lists the networks with messages: the list below it says what each tool does.
+
 ## [0.5.0] - 2026-12-24
 
 ### Changed
