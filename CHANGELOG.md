@@ -4,6 +4,12 @@ Format: [Keep a Changelog](https://keepachangelog.com). Versions follow SemVer.
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-27
+
+### Changed
+- The Instagram, TikTok and X entries say what these tools publish now: photos and carousels as well as videos, and on X a post with text only. Publishing works from the command line and through the local HTTP service, like the messages.
+- The lead and the page description name photos next to videos.
+
 ## [0.8.0] - 2026-12-24
 
 ### Changed

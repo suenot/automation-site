@@ -23,7 +23,7 @@ export const tools: Tool[] = [
     cli: "instagram-automation, igpub",
     repo: gh("instagram-automation"),
     summary:
-      "Reads and sends your direct messages, from the command line or a local HTTP service. Also publishes Reels, photos and image carousels.",
+      "Reads and sends your direct messages and publishes photos, carousels and videos, from the command line or a local HTTP service.",
   },
   {
     name: "tiktok-automation",
@@ -31,7 +31,7 @@ export const tools: Tool[] = [
     cli: "tiktok-automation, tiktok-publish",
     repo: gh("tiktok-automation"),
     summary:
-      "Reads and sends your direct messages, from the command line or a local HTTP service. Also publishes finished videos through TikTok Studio.",
+      "Reads and sends your direct messages and publishes videos and photos through TikTok Studio, from the command line or a local HTTP service.",
   },
   {
     name: "pinterest-automation",
@@ -63,7 +63,7 @@ export const tools: Tool[] = [
     cli: "x-automation, x-publish",
     repo: gh("x-automation"),
     summary:
-      "Reads and sends your direct messages, from the command line or a local HTTP service. Also reads the feed and search, replies and publishes videos.",
+      "Reads and sends your direct messages and publishes posts with text, photos or a video, from the command line or a local HTTP service. Also reads the feed and search.",
   },
   {
     name: "youtube-automation",

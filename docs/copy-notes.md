@@ -54,3 +54,10 @@ Chosen: "Reads and sends your Messenger messages, from the command line or a loc
 Tried: "Reads and sends your direct messages" (the same words as the other entries, but on Facebook people call it Messenger), "Reads and answers your Facebook chats" ("chats" is unclear next to comments), "Messenger from the command line" (hides the HTTP service).
 The entry lost "persistent Camoufox" and "idempotent request journal": they are details of the README.
 The lead stays: "on most of the networks below" is exact, all but YouTube have messages.
+
+## 2026-12-27: posts through the HTTP service
+
+Meanings: Instagram, TikTok and X publish photos too, X also plain text; publishing now works the same two ways as messages. Dropped: file limits, audiences and the AI label, all in the READMEs.
+Chosen: one sentence for messages and posts, "Reads and sends your direct messages and publishes photos, carousels and videos, from the command line or a local HTTP service."
+Tried: the old "Also publishes ..." as a second sentence (reads as if the HTTP service were for messages only), "Posts and messages from the command line" (does not say what can be posted), "Runs your Instagram" (promises too much).
+The lead: "publish your videos and photos". Tried "publish your posts" (Facebook, Threads and Pinterest take only a video) and "publish your finished videos" (no longer the whole truth).
